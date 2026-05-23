@@ -1,0 +1,12 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Copiamos directamente desde la raíz del contexto de build
+COPY ./package.json ./
+RUN npm install --only=production
+
+COPY ./server.js ./
+
+EXPOSE 3001
+CMD ["node", "server.js"]
