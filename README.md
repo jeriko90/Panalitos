@@ -1,1 +1,1 @@
-# Panalitos
+# Penalitos
